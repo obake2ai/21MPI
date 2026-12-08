@@ -1,0 +1,6 @@
+*/30 * * * * sudo swapoff -a && swapon -a
+*/30 * * * * pkill -f 75_sync_image_21m.py
+*/30 * * * * pkill feh
+*/30 * * * * pkill rclone
+*/30 * * * * /home/antix01/21MPI/75_run_with_delay.sh
+*/1 * * * * python3 /home/antix01/21MPI/75_sync_image_21m.py 01
